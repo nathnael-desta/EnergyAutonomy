@@ -2,8 +2,6 @@
 
 Grid-aware energy autonomy monitoring and decision-support dashboard built with Vue 3, Tailwind CSS, Chart.js, and ApexCharts. Designed to visualize telemetry and autonomous control decisions logged by an n8n energy-autonomy agent via Airtable alongside local appliance and battery state.
 
-<!-- TODO: Add live dashboard screenshot at docs/assets/dashboard-preview.png once connected to Airtable -->
-
 ## Architecture
 
 ```mermaid
